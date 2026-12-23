@@ -7,8 +7,9 @@ Kiln & Ember is a Pi-powered porcelain marketplace. Buyers can sign in with Pi, 
 - **Project name:** Kiln & Ember
 - **Chinese name:** 窑炉与余烬
 - **Preview:** [test.chais.top](https://test.chais.top) — deployed
-- **Test result:** 202/202 checks are mock-based.
-- **Testnet status:** The real Testnet end-to-end flow has not been validated. Mock results do not demonstrate that real Testnet authentication, payment, or settlement works.
+- **Mock regression checks:** The local project report says `npm run check` passed with 17 suites, 967 assertions, and 0 failures. These checks include mocked cloud-function calls; this result has not been independently run in this repository.
+- **Pi sign-in:** Reported verified on a real device in Pi Browser through the Sandbox entry (`Auth: OK`; `Seller: YES`). No account identifier is included here.
+- **Testnet status:** The real Testnet end-to-end flows for payments, refunds, and auctions have not been validated. Passing mock checks does not demonstrate these flows work on Testnet.
 
 ## Features
 
@@ -27,7 +28,7 @@ Complete and verify these items before submitting:
 - [ ] App logo compliant with Pi trademark guidelines
 - [ ] Interface preview images
 - [ ] PiNet integration
-- [ ] Privacy policy
+- [ ] Public privacy policy URL entered in the Developer Web Console
 - [ ] Public demo video (3 minutes or less), with its public link in the submission form
 - [ ] Team member list
 
