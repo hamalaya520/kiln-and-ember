@@ -23,20 +23,24 @@ Kiln & Ember is a Pi-powered porcelain marketplace. Buyers can sign in with Pi, 
 
 Complete and verify these items before submitting:
 
+- [ ] English app name and accurate English description
 - [ ] App logo compliant with Pi trademark guidelines
 - [ ] Interface preview images
-- [ ] Public demo video (3 minutes or less)
+- [ ] PiNet integration
 - [ ] Privacy policy
+- [ ] Public demo video (3 minutes or less), with its public link in the submission form
 - [ ] Team member list
-- [ ] Confirm PiNet integration and all current requirements in the Developer Web Console
+
+The public submission guidelines do not list `README.md` or `LICENSE` as submission materials. This README is project documentation; the repository's license decision remains pending.
 
 ## Official references
 
 - [Pi Next Hackathon rules and submission guide](https://minepi.com/pi-next/)
 - [Developer Web Console submission](https://developers.minepi.com/hackathon)
+- [Direct hackathon registration](https://developers.minepi.com/hackathon/register)
 - [Mainnet listing requirements](https://developers.minepi.com/docs/build-first-app/MainnetListing)
 - [Pi trademark guidelines](https://minepi.com/pi-trademark-guidelines/)
-- [PiNet integration guide](https://pi-apps.github.io/community-developer-guide/docs/importantTopics/piNet/)
+- [PiNet integration guide](https://pi-apps.github.io/community-developer-guide/docs/importantTopics/piNet/#pinet)
 
 ## Development and deployment
 
