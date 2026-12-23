@@ -1,42 +1,36 @@
-# Kiln & Ember (柴窑集市)
+# Kiln & Ember (窑炉与余烬)
 
-**Kiln & Ember is a Pi-powered porcelain marketplace where buyers sign in with Pi, browse kiln-fired ceramics, shop by cart, join timed auctions, and pay in Pi with server-verified payments. Sellers can list pieces, manage orders and shipping, handle returns and refunds, and track store performance in a role-isolated dashboard.**
-
-Kiln & Ember brings buyers and sellers of ceramics from historic kilns together in one marketplace.
+Kiln & Ember is a Pi-powered porcelain marketplace. Buyers can sign in with Pi, browse kiln-fired ceramics, use a shopping cart, join timed auctions, and pay in Pi. Sellers can list pieces, manage orders and shipping, handle returns and refunds, and view store performance in a role-isolated dashboard.
 
 ## Pi Next Hackathon 2026
 
 - **Project name:** Kiln & Ember
-- **Chinese subtitle:** 柴窑集市
-- **Test deployment:** [test.chais.top](https://test.chais.top)
-- **Pi authentication:** Confirmed on a real Pi device (`Auth: OK`; seller role: `YES`)
-- **Environment:** Sandbox enabled
-- **Reported build:** `20261223h`
-- **API version:** `3.2.0-stroop-precision`
-- **Storage:** KV and Blob
-
-The deployment details above reflect the project status reported on 2026-12-23. Verify them against the live app before submitting.
+- **Chinese name:** 窑炉与余烬
+- **Preview:** [test.chais.top](https://test.chais.top) — deployed
+- **Test result:** 202/202 checks are mock-based.
+- **Testnet status:** The real Testnet end-to-end flow has not been validated. Mock results do not demonstrate that real Testnet authentication, payment, or settlement works.
 
 ## Features
 
 - Pi sign-in for buyers and sellers
 - Browse kiln-fired porcelain and other ceramics
-- Shopping cart and Pi checkout with server-side payment verification
+- Shopping cart, Pi checkout, and server-side payment verification
 - Timed auctions
 - Seller listings, order and shipping management, returns and refunds
 - Role-isolated seller analytics dashboard
 
-## Preview and submission materials
+## Submission checklist
 
-Add the final materials here before submitting:
+Complete and verify these items before submitting:
 
-- **App logo:** Pending
-- **Interface preview images:** Pending
-- **Public demo video (3 minutes or less):** Pending
-- **Privacy policy:** Pending
-- **Team members:** Pending
+- [ ] App logo compliant with Pi trademark guidelines
+- [ ] Interface preview images
+- [ ] Public demo video (3 minutes or less)
+- [ ] Privacy policy
+- [ ] Team member list
+- [ ] Confirm PiNet integration and all current requirements in the Developer Web Console
 
-The Pi Next submission guide also asks for an accurate English app description and PiNet integration. Confirm all requirements in the Developer Web Console before submission.
+## Official references
 
 - [Pi Next Hackathon rules and submission guide](https://minepi.com/pi-next/)
 - [Developer Web Console submission](https://developers.minepi.com/hackathon)
@@ -46,8 +40,8 @@ The Pi Next submission guide also asks for an accurate English app description a
 
 ## Development and deployment
 
-Local setup, architecture details, tests, and deployment instructions are not documented in this repository yet. Add them alongside the application source so contributors and reviewers can reproduce the project.
+This repository currently contains only this README. Application source code, local setup, architecture, tests, and deployment instructions have not been added.
 
 ## License
 
-No license has been selected for this repository yet. Choose the project license before publishing reusable source code; do not assume a hackathon recommendation is a requirement.
+The public-release licensing strategy is pending confirmation. No `LICENSE` file is included.
